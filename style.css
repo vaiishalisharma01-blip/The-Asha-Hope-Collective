@@ -1,0 +1,97 @@
+/* Custom CSS (Deep Teal & Vibrant Orange Theme) */
+:root {
+    --primary-color: #00897b; /* Deep Teal */
+    --secondary-color: #ff9800; /* Vibrant Orange */
+    --dark-color: #004d40; /* Dark Teal for Navbar */
+    --light-bg: #f5f5f5;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    padding-top: 60px; /* Space for fixed-top navbar */
+}
+
+/* Navbar Styling */
+#mainNav {
+    background-color: var(--dark-color);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.navbar-brand {
+    font-weight: 700;
+}
+.nav-link {
+    transition: color 0.3s;
+}
+.nav-link:hover {
+    color: var(--secondary-color) !important;
+}
+
+/* Utility Class Overrides (Bootstrap) */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    transition: background-color 0.3s;
+}
+.btn-primary:hover {
+    background-color: #00695c;
+    border-color: #00695c;
+}
+
+.btn-donate {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    font-weight: 700;
+    transition: background-color 0.3s;
+}
+.btn-donate:hover {
+    background-color: #fb8c00;
+    border-color: #fb8c00;
+}
+
+.text-primary-theme {
+    color: var(--primary-color) !important;
+}
+
+/* Hero Section (Masthead) */
+#home-hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://source.unsplash.com/random/1920x1080/?children,volunteering'); 
+    background-size: cover;
+    background-position: center;
+    height: 90vh; /* Reduced slightly for context on the page */
+    min-height: 500px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#home-hero h1 {
+    font-size: 3.8rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* Section Styling */
+.content-section {
+    padding: 80px 0;
+}
+.bg-light-gray {
+    background-color: var(--light-bg);
+}
+
+/* Card Styling */
+.program-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+.program-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+.card-icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: var(--primary-color);
+}
